@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Raleway:wght@500;700&display=swap");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #1e293b;
+  color: #f8fafc;
+  margin: 0;
+  padding-bottom: 60px;
+  background-image: url("../img/kape.jpg");
+  background-size: 245px 380px;
+  background-position: right top;
+  background-repeat: repeat-y;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  padding: 10px 20px 12px 20px;
+  margin: 0;
+  color: #fbbf24;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px 20px 6px 20px;
+  margin: 0;
+  color: #fbbf24;
+}
+
+p {
+  padding: 6px 20px 6px 20px;
+  margin: 0;
+  color: #f8fafc;
+}
+
+table {
+  background-color: #0f172a;
+  margin: 10px 20px;
+  padding: 5px;
+  border: 3px solid #475569;
+  border-spacing: 0;
+}
+
+th {
+  background-color: #fbbf24;
+  color: #0f172a;
+  padding: 8px 12px;
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.05em;
+}
+
+td {
+  padding: 7px 12px;
+  border-bottom: 1px solid #334155;
+  color: #f8fafc;
+}
+
+nav {
+  padding: 8px 20px;
+  background-color: #0f172a;
+  border-top: 1px solid #475569;
+  border-bottom: 1px solid #475569;
+}
+
+nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.5em;
+  margin-right: 10px;
+}
+
+nav a:hover {
+  color: #fbbf24;
+}
+
+.button {
+  background-color: #fbbf24;
+  color: #0f172a;
+  border: 2px solid #fbbf24;
+  border-radius: 300px;
+  -webkit-transition: 0.3s background-color linear;
+  -moz-transition: 0.3s background-color linear;
+  -o-transition: 0.3s background-color linear;
+  transition: 0.3s background-color linear;
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px 20px 0 20px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #1e293b;
+  border-color: #fbbf24;
+  -webkit-transition: 0.1s background-color linear;
+  -moz-transition: 0.1s background-color linear;
+  -o-transition: 0.1s background-color linear;
+  transition: 0.1s background-color linear;
+  color: #fbbf24;
+}
+
+.offer {
+  text-transform: uppercase;
+}
+
+.logo {
+  height: 36px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.circle-badge {
+  position: fixed;
+  top: 20px;
+  right: 270px;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background-color: #fbbf24;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.85em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.45);
+}
+
+footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  padding: 10px 20px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  border-top: 1px solid #334155;
+  font-size: 0.85em;
+}
